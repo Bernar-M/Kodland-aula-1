@@ -1,0 +1,11 @@
+body {
+    font-family: Georgia,  sans-serif; /* Font family */
+    font-size: 11px; /* O tamanho da fonte principal<p></p> tag  */
+    background-color: #f0f0f0; /* A cor do plano de fundo da página */
+    color: #ff0000; /* A cor do texto */ 
+}
+h1 {
+    color: #0004ff; /* A cor do cabeçalho */
+    font-size: 24px; /* A cor da fonte do cabeçalho */
+    font-family: Arial, serif; /* A font usada no cabeçalho*/
+}
